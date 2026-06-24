@@ -1,0 +1,22 @@
+{"level":"error","message":"❌ MongoDB connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","service":"order-service","timestamp":"2026-06-24 14:31:24"}
+{"level":"error","message":"❌ MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.27","service":"order-service","timestamp":"2026-06-24 14:38:01"}
+{"level":"error","message":"❌ MongoDB connection failed: querySrv ENOTFOUND _mongodb._tcp.27","service":"order-service","timestamp":"2026-06-24 14:40:26"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:44:04"}
+{"level":"info","message":"🚀 Order Service running on port 8003 in development mode","service":"order-service","timestamp":"2026-06-24 14:44:04"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:45:34"}
+{"level":"info","message":"🚀 Order Service running on port 8003 in development mode","service":"order-service","timestamp":"2026-06-24 14:45:34"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:47:40"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:48:30"}
+{"level":"info","message":"🚀 Order Service running on port 8004 in development mode","service":"order-service","timestamp":"2026-06-24 14:48:30"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:55:32"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:55:32"}
+{"level":"info","message":"🚀 Order Service running on port 8004 in development mode","service":"order-service","timestamp":"2026-06-24 14:55:32"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:58:04"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 14:58:04"}
+{"level":"info","message":"🚀 Order Service running on port 8004 in development mode","service":"order-service","timestamp":"2026-06-24 14:58:04"}
+{"level":"warn","message":"MongoDB disconnected. Attempting reconnection...","service":"order-service","timestamp":"2026-06-24 15:03:24"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 15:06:19"}
+{"level":"info","message":"🚀 Order Service running on port 8004 in development mode","service":"order-service","timestamp":"2026-06-24 15:06:19"}
+{"level":"warn","message":"MongoDB disconnected. Attempting reconnection...","service":"order-service","timestamp":"2026-06-24 15:09:05"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"order-service","timestamp":"2026-06-24 16:54:50"}
+{"level":"info","message":"🚀 Order Service running on port 8004 in development mode","service":"order-service","timestamp":"2026-06-24 16:54:50"}
